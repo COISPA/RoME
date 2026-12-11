@@ -1,0 +1,120 @@
+name: Bug report
+description: Report a reproducible problem in RoME.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Only issues concerning the latest available version of RoME
+        will be addressed.
+
+        **This issue and all attachments are public.**
+        You are responsible for ensuring that you have permission to share
+        the uploaded material and for removing or anonymising confidential,
+        personal or restricted information.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I am using the latest available version of RoME and have reproduced the problem with that version.
+          required: true
+        - label: I have checked the documentation and searched existing issues.
+          required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: RoME version
+      description: Enter the exact installed version.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: interface
+    attributes:
+      label: How are you using RoME?
+      options:
+        - R functions or scripts
+        - Local Shiny application
+        - Hosted Shiny application
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: |
+        Provide your operating system and R version.
+        Paste sessionInfo() if available.
+        If using Shiny, include the browser and, for a hosted application,
+        its URL. If any details are unavailable, state this explicitly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: |
+        Describe the exact commands, functions and parameter values used.
+        For a graphical interface, describe the sequence of pages,
+        buttons, settings and file selections.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour and error messages
+      description: |
+        What happened instead? Include the complete error message,
+        console output or relevant log entries.
+        If no error appeared, state this explicitly.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Reproducible example and input data
+      description: |
+        Providing example data and a minimal reproducible example is
+        strongly recommended. Without sufficient information to reproduce
+        the problem, a fix cannot be guaranteed.
+        You can attach files to this field.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Screenshots or other relevant details.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public information acknowledgement
+      options:
+        - label: I understand that this issue and its attachments are public, and I am responsible for the material I share.
+          required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        Submission does not guarantee a software change or a response
+        within a specific time.
