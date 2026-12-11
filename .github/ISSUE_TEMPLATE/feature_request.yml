@@ -1,0 +1,83 @@
+name: Feature request
+description: Propose and justify an improvement to RoME.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please check the latest available version of RoME before
+        requesting a feature.
+
+        **This issue and all attachments are public.**
+        You are responsible for ensuring that you have permission to share
+        the uploaded material and for removing or anonymising confidential,
+        personal or restricted information.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I have checked the latest available version of RoME, the documentation and existing issues for similar requests.
+          required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Current workflow and RoME version
+      description: |
+        Specify the exact version, how you use RoME,
+        and the quality check or task involved.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or unmet need
+      description: Explain the limitation and who would benefit from addressing it.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe the requested change and how it would fit into the workflow.
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Concrete example and expected result
+      description: |
+        Describe a scenario and what a successful result would look like.
+        Example data are optional.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: |
+        Describe existing functions or workarounds you have considered
+        and why they are insufficient. If none, state this explicitly.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Public information acknowledgement
+      options:
+        - label: I understand that this issue and its attachments are public, and I am responsible for the material I share.
+          required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        Requests are assessed according to project scope and available
+        resources. Submission does not guarantee implementation or a
+        response within a specific time.
